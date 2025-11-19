@@ -1,4 +1,4 @@
-# 🎮 Guia Completo: Agendador de Jogos com Claude
+# 🎮 Guia Completo: Agendador de Jogos com Claude.ai
 
 ## 📖 O que é este sistema?
 
@@ -27,7 +27,7 @@ Este é um **agendador inteligente de jogos** que organiza automaticamente parti
 
 Você precisará de **2 informações principais**:
 
-#### **A) Lista de jogos já realizados** (opcional, mas recomendado)
+#### **A) Lista de jogos já realizados** (Necessário para nao gerar jogos ja ocorridos)
 ```
 CONFRONTOS JÁ REALIZADOS:
 Série A:
